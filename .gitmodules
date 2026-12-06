@@ -1,0 +1,3 @@
+[submodule "tiktok-downloader-mcp"]
+	path = tiktok-downloader-mcp
+	url = https://github.com/abdouldotdev/tiktok-downloader-mcp.git
